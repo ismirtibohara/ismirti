@@ -1,0 +1,215 @@
+/* ---------- basic reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+/* ---------- navigation bar ---------- */
+#nav_bar {
+    background-color: #514f65;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+#nav_bar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+#nav_bar a:hover {
+    color: yellow;
+}
+
+/* ---------- slider ---------- */
+#slider {
+    display: flex;
+    height: 300px;
+}
+
+#slider_left {
+    width: 70%;
+}
+
+#slider_left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#slider_right {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+#slider_right_top {
+    height: 50%;
+    background-color: #e07a5f;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#slider_right_bottom {
+    height: 50%;
+    background-color: #3d405b;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---------- product cards ---------- */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+    padding: 20px;
+}
+
+.product {
+    width: 23.5%;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.product span {
+    display: block;
+    margin: 8px 0;
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.add_to_cart {
+    background-color: #514f65;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add_to_cart:hover {
+    background-color: green;
+}
+
+/* ---------- login and register forms ---------- */
+#login_form, #reg_form {
+    width: 350px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#login_form input, #reg_form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+}
+
+#login_form input[type="button"], #reg_form input[type="button"] {
+    background-color: #514f65;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* ---------- profile ---------- */
+#profile_box {
+    width: 350px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+#profile_box img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#profile_box p {
+    margin-top: 10px;
+}
+
+/* ---------- footer ---------- */
+footer {
+    background-color: #514f65;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ---------- media queries (responsive) ---------- */
+
+/* tablets: 700px and below */
+@media (max-width: 700px) {
+    .product {
+        width: 49%;
+    }
+
+    #slider {
+        height: 220px;
+    }
+}
+
+/* mobiles: 550px and below */
+@media (max-width: 550px) {
+    #nav_bar {
+        flex-direction: column;
+        background-color: #7a72c4;
+        gap: 10px;
+    }
+
+    #slider {
+        flex-direction: column;
+        height: auto;
+    }
+
+    #slider_left, #slider_right {
+        width: 100%;
+    }
+
+    #slider_right {
+        flex-direction: row;
+    }
+
+    #slider_right_top, #slider_right_bottom {
+        height: 80px;
+        width: 50%;
+    }
+
+    .product {
+        width: 100%;
+    }
+
+    #login_form, #reg_form, #profile_box {
+        width: 90%;
+    }
+}
